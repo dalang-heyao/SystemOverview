@@ -1,0 +1,6 @@
+# generated local usage data (personal disk/network history, do not publish)
+.cache/
+
+# python
+__pycache__/
+*.pyc
